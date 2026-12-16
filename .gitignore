@@ -1,0 +1,12 @@
+/assets/
+/media/
+/renders/
+/private/
+.env
+*.mp4
+*.mov
+*.m4a
+*.wav
+*.srt
+*.zip
+__pycache__/
